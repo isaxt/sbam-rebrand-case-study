@@ -12,7 +12,7 @@ Open `index.html` in a browser. There is nothing to install or build.
 ## Files
 
 - `css/base.css` holds the colors, type and anything both pages share. `case-study.css` and `website.css` hold the rest.
-- `js/settle.js` draws the pixel animation. `js/case-study.js` runs the three-logo slider and the scrolling sneaker story.
+- `js/settle.js` draws the pixel animation. `js/case-study.js` runs the scrolling sneaker story.
 - `js/cells/` holds the picture data for the animation, one file per picture.
 
 ## Using the settle animation

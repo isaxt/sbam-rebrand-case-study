@@ -23,22 +23,6 @@ figcaption { margin-top: 14px; font-size: 18px; }
 .chair { width: 100%; max-width: 400px; aspect-ratio: 160 / 220; }
 .states p { margin-top: 8px; }
 
-/* Three logos and one slider */
-.mixer { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: 36px; font-size: 18px; font-weight: 500; }
-.mixer label { display: flex; align-items: center; gap: 16px; flex: 0 1 460px; }
-input[type=range] { flex: 1; width: 100%; height: 44px; margin: 0; accent-color: var(--aisle); }
-.routes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 28px; }
-.routes h3 { margin-top: 20px; }
-.routes p { margin-top: 8px; }
-.stage { display: grid; place-items: center; aspect-ratio: 2 / 1; padding: 5%; overflow: hidden; }
-.stage > * { width: 100%; height: auto; }
-.stage-slam { background: #FFD300; }
-.stage-settle { background: var(--daylight); }
-.stage-settle canvas { width: 88%; aspect-ratio: 386 / 174; }
-.burst-letter { fill: #FFD300; }
-.copies { isolation: isolate; overflow: visible; }
-.sheet { mix-blend-mode: multiply; }
-
 /* Color and type */
 .swatches { display: flex; flex-wrap: wrap; margin: clamp(28px, 3.4vw, 48px) 0 0; padding: 0; list-style: none; }
 .swatches li { display: flex; flex-direction: column; justify-content: flex-end; flex: 1.6 1 150px; min-height: 210px; padding: 20px 22px; font-size: 17px; line-height: 1.4; }
@@ -109,7 +93,7 @@ td:last-child { width: 24%; padding-right: 0; }
 }
 
 @media (max-width: 860px) {
-  .hero-text, .columns, .pair, .routes { grid-template-columns: minmax(0, 1fr); }
+  .hero-text, .columns, .pair { grid-template-columns: minmax(0, 1fr); }
   .states { gap: 16px; }
   .states h3 { font-size: 24px; }
   .states p { font-size: 16px; line-height: 1.4; }
@@ -129,7 +113,6 @@ td:last-child { width: 24%; padding-right: 0; }
 @media (max-width: 600px) {
   .notes { grid-template-columns: minmax(0, 1fr); }
   .swatches li { min-height: 130px; }
-  .mixer label { flex-basis: 100%; }
   .credits > div { grid-template-columns: minmax(0, 1fr); }
   thead { display: none; }
   tr { display: block; padding: 18px 0; border-bottom: 1px solid var(--haze); }
