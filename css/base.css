@@ -1,0 +1,114 @@
+/* Shared by the case study and the concept website */
+
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url('../fonts/source-serif-4.woff2') format('woff2');
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Hanken Grotesk';
+  src: url('../fonts/hanken-grotesk.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --aisle: #0B2328;
+  --petrol: #1E4A50;
+  --haze: #7FA6A6;
+  --daylight: #E3ECE9;
+  --apricot: #FF9A5C;
+  --apricot-light: #FFE3D1;
+  --muted: #3D5A5E;
+  --serif: 'Source Serif 4', Georgia, serif;
+  --sans: 'Hanken Grotesk', system-ui, sans-serif;
+  --gutter: clamp(20px, 5vw, 72px);
+  --space: clamp(64px, 9vw, 128px);
+}
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: #FFFFFF;
+  color: var(--aisle);
+  font: 400 clamp(18px, 1.45vw, 21px)/1.6 var(--sans);
+  overflow-x: clip;
+}
+
+h1, h2, h3, .listing-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 300;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+}
+
+h1 { font-size: clamp(48px, 6.4vw, 92px); line-height: 1; }
+h2 { font-size: clamp(42px, 5.2vw, 76px); line-height: 1.04; }
+h3 { font-size: clamp(27px, 2.4vw, 34px); line-height: 1.14; letter-spacing: -0.012em; }
+
+p { margin: 0; }
+p + p { margin-top: 20px; }
+img, canvas, svg { display: block; max-width: 100%; }
+img { height: auto; }
+canvas { image-rendering: pixelated; }
+
+a { color: var(--petrol); }
+a:hover { color: var(--aisle); }
+:focus-visible { outline: 3px solid var(--apricot); outline-offset: 3px; }
+
+.wrap { max-width: 1296px; margin: 0 auto; }
+section, footer { padding: var(--space) var(--gutter); }
+
+.aisle { background: var(--aisle); color: #FFFFFF; }
+.petrol { background: var(--petrol); color: #FFFFFF; }
+.haze { background: var(--haze); }
+.daylight { background: var(--daylight); }
+.apricot { background: var(--apricot); }
+
+.button, button {
+  display: inline-block;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--aisle);
+  color: #FFFFFF;
+  font: 600 18px/50px var(--sans);
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover, button:hover { background: var(--petrol); color: #FFFFFF; }
+.button.light { background: #FFFFFF; color: var(--aisle); }
+.button.light:hover { background: var(--daylight); }
+
+.skip { position: absolute; left: 12px; top: -80px; z-index: 5; padding: 12px 18px; background: #FFFFFF; }
+.skip:focus { top: 12px; }
+
+/* A draft listing, used on both pages */
+.listing { background: #FFFFFF; font-size: 17px; line-height: 1.4; }
+.listing-title { padding: 22px 20px 16px; font-size: 28px; }
+.listing dl { margin: 0; }
+.listing dl > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 20px;
+  align-items: center;
+  padding: 13px 20px;
+  border-top: 1px solid var(--daylight);
+}
+.listing dt { font-size: 16px; color: var(--muted); }
+.listing dd { margin: 0; font-size: 19px; font-weight: 500; }
+.listing .source { grid-column: 2; grid-row: 1 / 3; font-size: 16px; font-weight: 400; color: var(--muted); text-align: right; }
+.listing .flagged { background: var(--apricot-light); }
+.listing .flagged .source { font-weight: 600; color: var(--aisle); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

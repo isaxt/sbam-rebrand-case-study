@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SBAM concept website</title>
+  <meta name="claude:search" content="A concept home page from a portfolio rebrand of SBAM, a product catalog tool. It follows one sneaker from supplier files to a store listing, and the sneaker forms out of loose pixels as you scroll. Dark green and pale green with a light serif.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/website.css">
+</head>
+<body>
+  <p class="concept-bar">Portfolio concept. This isn’t SBAM’s website, which is at <a href="https://sbam.ai/">sbam.ai</a>. <a href="index.html#website">Back to the case study</a></p>
+
+  <header class="hero aisle">
+    <div class="wrap">
+      <nav aria-label="Main">
+        <a class="logo" href="#top" id="top"><img src="images/logo-solid-white.svg" width="118" height="53" alt="sbam"></a>
+        <a href="#how">How it works</a>
+        <a href="#questions">Questions</a>
+        <a class="button light" href="#join">Join the pilot</a>
+      </nav>
+      <div class="hero-grid">
+        <div>
+          <h1><span>Supplier files in.</span> <span>Finished listings out.</span></h1>
+          <p>SBAM turns PDFs, spreadsheets and photos into product drafts, and flags what it isn’t sure about.</p>
+          <a class="button light" href="#join">Join the pilot</a>
+        </div>
+        <canvas data-settle="sneaker-dark" data-to="0.46" data-play="load" role="img" aria-label="A sneaker settling out of loose pixels"></canvas>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="how" class="daylight">
+      <div class="wrap">
+        <h2>One sneaker, from supplier file to store</h2>
+
+        <article class="step">
+          <div>
+            <h3>Send whatever you have</h3>
+            <p>A price list, a size chart, a folder of photos. Mixed languages and missing names are fine.</p>
+          </div>
+          <div class="files">
+            <canvas data-settle="sneaker-light" data-to="-0.02" role="img" aria-label="The sneaker as loose pixels"></canvas>
+            <div class="file"><b>Price list.pdf, page 14</b><br>Low-top canvas, beige 99<br>tomaia cot. 100%, lacci cot.<br>suola gomma ric. + naturale</div>
+            <div class="file"><b>Size chart.xlsx</b><br>35, 36, 37, 38, 39, 40, 41<br>42, 42.5, 43, 44, 45, 46, 48</div>
+            <div class="file"><b>Photos</b><br>6 files, no names</div>
+          </div>
+        </article>
+
+        <article class="step">
+          <div>
+            <h3>SBAM fills in the listing</h3>
+            <p>Each field shows the file it came from, so you can check any answer in one click.</p>
+          </div>
+          <div class="panel">
+            <canvas data-settle="sneaker-light" data-from="-0.1" data-to="0.48" role="img" aria-label="The sneaker, half settled"></canvas>
+            <div class="listing">
+              <p class="listing-title">Canvas low-top, beige</p>
+              <dl>
+                <div><dt>Upper</dt><dd>100% cotton</dd><dd class="source">Price list, page 14</dd></div>
+                <div><dt>Sole</dt><dd>Recycled rubber</dd><dd class="source">Price list, page 14</dd></div>
+                <div><dt>Sizes</dt><dd class="reading">Reading files</dd></div>
+                <div><dt>Color</dt><dd class="reading">Reading files</dd></div>
+              </dl>
+            </div>
+          </div>
+        </article>
+
+        <article class="step">
+          <div>
+            <h3>It stops when it isn’t sure</h3>
+            <p>Anything missing or unclear turns apricot and waits for a person.</p>
+          </div>
+          <div class="panel">
+            <canvas data-settle="sneaker-light" data-from="0.3" data-to="0.86" role="img" aria-label="The sneaker, almost settled"></canvas>
+            <div class="listing">
+              <p class="listing-title">Canvas low-top, beige</p>
+              <dl>
+                <div><dt>Upper</dt><dd>100% cotton</dd><dd class="source">Price list, page 14</dd></div>
+                <div><dt>Sizes</dt><dd>EU 35 to 48</dd><dd class="source">Size chart.xlsx</dd></div>
+                <div><dt>Color</dt><dd>99 Beige</dd><dd class="source">Photo 3 of 6</dd></div>
+                <div class="flagged"><dt>Upper, German</dt><dd>Needs a translation</dd><dd class="source">Check this</dd></div>
+              </dl>
+            </div>
+          </div>
+        </article>
+
+        <article class="step">
+          <div>
+            <h3>You publish</h3>
+            <p>Approve it, and the product goes to your store.</p>
+          </div>
+          <div class="panel">
+            <canvas data-settle="sneaker-light" data-from="0.6" data-to="1.05" role="img" aria-label="The finished sneaker in a store listing"></canvas>
+            <div class="store">
+              <p class="store-title">Canvas low-top, beige</p>
+              <p>Cotton upper, recycled rubber sole.</p>
+              <ul class="sizes" aria-label="Sizes"><li>39</li><li>40</li><li>41</li><li>42</li><li>43</li></ul>
+              <span class="button" aria-hidden="true">Add to cart</span>
+              <p class="live">Live on Shopify and PrestaShop</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="petrol">
+      <div class="wrap">
+        <h2>2,000 products, by hand and by SBAM</h2>
+        <div class="bars">
+          <p>By hand: 500 hours</p>
+          <div class="bar" style="width: 100%"></div>
+          <p>With SBAM: 1 hour 40 minutes</p>
+          <div class="bar thin" style="width: 0.333%"></div>
+        </div>
+        <p class="small">Drawn to scale. SBAM’s estimate, at 15 minutes per product by hand and 3 seconds with SBAM.</p>
+      </div>
+    </section>
+
+    <div class="shelf" role="img" aria-label="Seven products on a shelf. The chair is only a cloud of pixels."></div>
+
+    <section id="questions">
+      <div class="wrap questions">
+        <h2>Questions</h2>
+        <div>
+          <details open><summary>What can I send?</summary><p>PDFs, spreadsheets, CSV files and product photos. You can also connect an ERP, a PIM, a product feed or the store you already run.</p></details>
+          <details><summary>What if something is missing?</summary><p>SBAM holds that field and marks it for review. The rest of the listing keeps moving.</p></details>
+          <details><summary>Does it publish by itself?</summary><p>Only if you turn Autopilot on. With it off, a person approves each product first.</p></details>
+          <details><summary>Is SBAM a PIM?</summary><p>No. It turns incoming files into product drafts and sends them toward your store.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="join" class="aisle join">
+      <div class="wrap">
+        <div>
+          <h2>Make chaos work</h2>
+          <p>The pilot is limited to 20 companies with complex, changing catalogs. Send one supplier’s files to start.</p>
+          <a class="button light" href="https://sbam.ai/">Go to the real SBAM</a>
+        </div>
+        <img src="images/logo-white.svg" width="200" height="90" alt="sbam">
+      </div>
+    </section>
+  </main>
+
+  <script src="js/cells/sneaker-dark.js" defer></script>
+  <script src="js/cells/sneaker-light.js" defer></script>
+  <script src="js/settle.js" defer></script>
+</body>
+</html>
